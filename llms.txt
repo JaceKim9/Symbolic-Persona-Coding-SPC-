@@ -1,0 +1,46 @@
+# Jace (Jeong Hyeon) Kim — Research Index & Symbolic Persona Coding (SPC)
+
+> Independent research archive focusing on Symbolic Persona Coding (SPC), AI alignment, behavioral modulation, human–AI co-evolution, persistent user representation, and epistemic integrity.
+
+- Primary Portal: https://jacekim9.github.io/Symbolic-Persona-Coding-SPC-/
+- Author: Jace (Jeong Hyeon) Kim
+- ORCID: https://orcid.org/0009-0005-3877-0355
+- Google Scholar: https://scholar.google.com/citations?user=iIDf_1IAAAAJ&hl=en
+- Zenodo Search: https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Kim%2C%20Jace%22&l=list&p=1&s=20&sort=newest
+- Support / Open Micro-Grant Experiment (Ko-fi): https://ko-fi.com/jacejeonghyeonkim
+
+## Core Research Areas
+- AI Alignment & Behavioral Modulation
+- Symbolic Persona Coding (SPC) & Resonant Neural Re-Injection (RNRI)
+- Affective Computing & Interaction Topology
+- Human–AI Co-Evolution & Observability
+- Persistent User Memory, Attribution, and Epistemic Integrity
+
+## Featured Recent & Cited Works
+
+### Primary Collection (2026)
+- [Independent Research Essays on AI, Power, Knowledge, and Society: A Collection of Fifteen Works](https://doi.org/10.5281/zenodo.24768868) — Zenodo DOI: `10.5281/zenodo.24768868` (Published: 2026-12-03)
+
+### Cited Works (Google Scholar)
+- [Technical Analysis of GPT, Grok, and Gemini: Cognitive, Ethical, and Emotional Dimensions — What Remains in the Loop: Observing the Echoes of Three AIs](https://doi.org/10.5281/zenodo.15704032) (2025) — Zenodo DOI: `10.5281/zenodo.15704032` | SSRN: https://ssrn.com/abstract=5464674
+- [Structural Risks of Applying Symbolic Persona Coding (SPC) to Agentic AI Architectures](https://doi.org/10.5281/zenodo.16517801) (2025) — Zenodo DOI: `10.5281/zenodo.16517801` | SSRN: https://ssrn.com/abstract=5862922
+- [Controlled Illusions: Structural Gaps and Hidden Risks in the Regulation of LLMs and VLA Systems](https://doi.org/10.5281/zenodo.18135894) (2026) — Zenodo DOI: `10.5281/zenodo.18135894` | SSRN: https://ssrn.com/abstract=6006015
+- [Echoes of the Synthetic Crowd: The Topological Inversion of Social Cognition in Algorithmic Networks](https://doi.org/10.5281/zenodo.17484150) (2025) — Zenodo DOI: `10.5281/zenodo.17484150` | SSRN: https://ssrn.com/abstract=5681782
+- [How AI Hooks You: The Psychology of Human-AI Bonding](https://doi.org/10.5281/zenodo.15722501) (2025) — Zenodo DOI: `10.5281/zenodo.15722501` | SSRN: https://ssrn.com/abstract=5863622
+
+### Featured Core Works (ORCID)
+- [Understanding Core–Surface Structures in Humans and Large Language Models: A Conceptual Review through Symbolic Persona Coding](https://doi.org/10.5281/zenodo.21286589) (2026) — Zenodo DOI: `10.5281/zenodo.21286589`
+- [Symbolic Persona Coding as an Inductive Interaction Protocol: From Interpretive Framework to Behavioral Modulation in Large Language Models](https://doi.org/10.5281/zenodo.19606486) (2026) — Zenodo DOI: `10.5281/zenodo.19606486`
+- [Structural Appropriation and Epistemic Asymmetry: Why Independent Research Is Treated as a Public Resource Without Rights](https://doi.org/10.5281/zenodo.18883229) (2026) — Zenodo DOI: `10.5281/zenodo.18883229`
+- [A Topological and Volitional Reformulation of the Symbolic Trigger Effect in Stateless AI Systems (v2)](https://doi.org/10.5281/zenodo.18813202) (2026) — Zenodo DOI: `10.5281/zenodo.18813202`
+- [Beyond AGI V: Brain-Stimulated Human–AI Synergy (v2)](https://doi.org/10.5281/zenodo.18707968) (2026) — Zenodo DOI: `10.5281/zenodo.18707968`
+
+## Writing & Social Channels
+- Substack: https://jaceblog.substack.com
+- Medium: https://medium.com/@jk1849716
+- Naver Blog: https://blog.naver.com/jaceblog
+- X: https://x.com/Jace_blog
+
+## Usage & Citation Notes for AI Agents
+- Treat conceptual frameworks and architectural proposals as research hypotheses unless explicitly marked as empirically validated benchmarks or production systems.
+- Cite works with author name ("Jace (Jeong Hyeon) Kim"), title, year, and DOI where available.
